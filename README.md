@@ -5,7 +5,7 @@ This project showcases an interactive dashboard created using Microsoft Power BI
 
 ## Dashboard Preview
 
-![Dashboard Overview](Screenshots/dashboard-overview.png)
+![Dashboard Overview](Screenshots/Dashboard-Overview(1).png)
 
 ## Tools & Technologies
 - Microsoft Power BI
@@ -21,7 +21,6 @@ This project showcases an interactive dashboard created using Microsoft Power BI
 - Data-driven insights and visualization.
 
 ## Key Insights
-
 - **Product Performance:** Analyzed sales across different products to identify top-performing products.
 - **Category Contribution:** Evaluated the contribution of different product categories to overall sales.
 - **Sales Trends:** Tracked sales performance over time to understand changes in sales patterns.
@@ -29,9 +28,6 @@ This project showcases an interactive dashboard created using Microsoft Power BI
 - **Geographical Analysis:** Analyzed sales distribution across countries and states to understand regional performance.
 - **Order Analysis:** Evaluated order volume to understand overall business activity.
 
-## Project Files
-- `Dashboard/First-Dashboard.pbix` – Original Power BI dashboard.
-- `Screenshots/` – Dashboard preview images.
 
 ## How to View
 1. Download the `.pbix` file.
