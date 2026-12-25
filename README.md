@@ -5,7 +5,7 @@ This project showcases an interactive dashboard created using Microsoft Power BI
 
 ## Dashboard Preview
 
-![Dashboard Overview](Screenshots/Dashboard-Overview(1).png)
+![Dashboard Overview](Screenshots/Dashboard%20Overview%20(1).png)
 
 ## Tools & Technologies
 - Microsoft Power BI
